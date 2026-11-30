@@ -394,3 +394,10 @@ RESIN_PORT=2260 \
 - **Prohibited use**: You must not use this project for unauthorized access, control-evasion, fraud, attacks, abusive traffic generation, or other illegal or non-compliant activity.
 - **No warranty**: This project is provided on an "AS IS" basis, without express or implied warranties, including but not limited to merchantability, fitness for a particular purpose, and non-infringement.
 - **Limitation of liability**: To the maximum extent permitted by applicable law, authors and contributors are not liable for any direct, indirect, incidental, special, exemplary, or consequential damages arising from use of, or inability to use, this project.
+
+
+## 📖 Notes
+Content is for learning reference only.
+Information may become outdated.
+## 💬 Correction
+If you find mistakes, submit PR to fix.
